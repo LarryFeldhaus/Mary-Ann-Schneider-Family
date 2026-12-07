@@ -1,0 +1,45 @@
+var _____WB$wombat$assign$function_____=function(name){return (globalThis._wb_wombat && globalThis._wb_wombat.local_init && globalThis._wb_wombat.local_init(name))||globalThis[name];};if(!globalThis.__WB_pmw){globalThis.__WB_pmw=function(obj){this.__WB_source=obj;return this;}}{
+let window = _____WB$wombat$assign$function_____("window");
+let self = _____WB$wombat$assign$function_____("self");
+let document = _____WB$wombat$assign$function_____("document");
+let location = _____WB$wombat$assign$function_____("location");
+let top = _____WB$wombat$assign$function_____("top");
+let parent = _____WB$wombat$assign$function_____("parent");
+let frames = _____WB$wombat$assign$function_____("frames");
+let opener = _____WB$wombat$assign$function_____("opener");
+/* :asset_packager_compatibility, 'config/asset_packages.yml' @ 1545429914 */
+
+
+/* :asset_packager_compatibility, 'config/asset_packages.yml' @ 1545429914 */
+
+
+/* :files, 'public/javascripts/shared', ... @ (none) */
+
+
+/* :files, 'app/views', ... @ (none) */
+
+
+/* :files, 'app/views', ... @ (none) */
+
+
+/* :class_inlines, 'app/views', ... @ 1545429913 */
+/* app/views/login/checkout_flow_login.coffee @ 1545429913 */
+(function(){Scribd.CheckoutFlowLogin=function(){function e(e,t){this.container=$(e),this.next_url=t,this.page_name="checkout_flow_login",this.forgot_pw_lb=null,this.container.track({action:"view",label:this.page_name}),this.container.dispatch("click",{default_input:function(e){return function(e,t){var n;return n=$(t.target),n.removeClass("greyed"),n.attr("value")===n.attr("default")?n.attr("value",""):void 0}}(this),forgot_password:function(e){return function(t,n){return e.forgot_pw_lb=Scribd.Lightbox.open("forgot_password_lb",Scribd.ForgotPasswordLightbox,e),!1}}(this)}),this.initialize_input_labels(),this.container.on("Scribd:Facebook:login_success",function(e){return function(t,n){return window.location.href=e.next_url}}(this))}return e.prototype.initialize_input_labels=function(){var e,t,n,r,i;for(r=$(".default_input"),i=[],e=0,n=r.length;n>e;e++)t=r[e],t=$(t),""===t.attr("value")?(t.attr("value",t.attr("default")),i.push(t.addClass("greyed"))):i.push(void 0);return i},e.prototype.show=function(){return this.forgot_pw_lb?this.forgot_pw_lb.close():void 0},e}()}).call(this);
+
+}
+
+/*
+     FILE ARCHIVED ON 22:35:24 Dec 31, 2018 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 19:54:08 Jul 10, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.292
+  load_resource: 196.726 (2)
+  PetaboxLoader3.resolve: 134.082 (2)
+  PetaboxLoader3.datanode: 19.482 (2)
+*/

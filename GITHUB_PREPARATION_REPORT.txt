@@ -1,0 +1,27 @@
+Mary Ann Schneider Family — GitHub preparation report
+
+Primary recovered HTML pages: 15
+Files and directories: 355
+Original home page: Mary Ann Schneider Family.html (also copied to index.html)
+Original HTML pages preserved in separate source ZIP.
+
+internal links repaired: 157
+external archive links retained: 199
+Box links unwrapped (unverified): 95
+email links repaired: 5
+
+Local supporting asset references not found: 0
+
+Unmapped archive URLs: 1
+  https://www.lfeldhaus.com/maryannschneiderfamilygenealogy/id3.html
+
+Note: External archived links may still require review; Box links are not verified.
+The package has not yet been browser-tested on GitHub Pages.
+
+V2 ADDENDUM — Original Mary Ann Schneider Feldhaus (id3) recovered:
+Added Mary Ann Schneider Feldhaus.html plus its complete recovered _files folder.
+Updated 13 menu/page references in 13 HTML pages.
+Local image references missing on added page: 0
+Original biography, captions, images, and Trellix design retained.
+External Box photo enlargement links not live-verified.
+Original first-package note about id3 being missing is superseded by this addendum.

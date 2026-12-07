@@ -1,0 +1,9 @@
+Mary Ann Schneider Family - recovery review
+Original page text and layout retained. Local document viewer fixes made.
+Nine recovered documents: BenBosseShootingStories_4.pdf, BernardBosseObit.jpg, Calvary Cemetery Dayton OH-Schneiders.pdf, Holy_Faith_DanAllen_Report.pdf, MaryAnnDosch.pdf, MaryMargaretWaltonLtr.pdf, William Zachariah Padgett Family Group Sheet.pdf, PJSchneider.pdf, Lottie.pdf
+Old Box/Scribd preview iframes replaced with local PDF/image references in original positions.
+External historical links are not all verified. Mary Ann Schnider Ancestor Report remains a Scribd iframe because its PDF was not supplied.
+Two tombstone images auto-oriented from EXIF orientation 6; original source remains in earlier archive ZIP.
+Internal Feldhaus Family / Larry's Home Page menu links point to locally available Feldhaus Family Genealogy.html.
+Question mark display problems beyond the document viewers still require browser review.
+Local references remaining missing: []
